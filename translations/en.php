@@ -1,0 +1,26 @@
+<?php
+
+return [
+	'roles'                      => 'Roles',
+	'role.create'                => 'New role',
+	'role.delete.confirm'        => 'Do you really want to delete the role "{title}"?',
+	'role.delete.users'          => 'Cannot delete: {count} user(s) still have this role',
+	'role.name'                  => 'Name (ID)',
+	'role.name.help'             => 'Lowercase, no spaces. This becomes the role ID.',
+	'role.name.required'         => 'Role name is required',
+	'role.name.reserved'         => 'Cannot create a role with a reserved name',
+	'role.name.duplicate'        => 'A role with this name already exists',
+	'role.notFound'              => 'Role not found',
+	'role.permissions'           => 'Permissions',
+	'role.permissions.saved'     => 'Permissions saved',
+	'role.protected'             => 'This role cannot be edited',
+	'role.admin.only'            => 'Only admins can manage roles',
+	'description'                => 'Description',
+	'permission.access'          => 'Access',
+	'permission.files'           => 'Files',
+	'permission.languages'       => 'Languages',
+	'permission.pages'           => 'Pages',
+	'permission.site'            => 'Site',
+	'permission.users'           => 'Users',
+	'permission.user'            => 'User (own)',
+];

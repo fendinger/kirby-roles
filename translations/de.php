@@ -1,0 +1,26 @@
+<?php
+
+return [
+	'roles'                      => 'Rollen',
+	'role.create'                => 'Neue Rolle',
+	'role.delete.confirm'        => 'Möchtest du die Rolle „{title}" wirklich löschen?',
+	'role.delete.users'          => 'Kann nicht gelöscht werden: {count} Benutzer haben noch diese Rolle',
+	'role.name'                  => 'Name (ID)',
+	'role.name.help'             => 'Kleinbuchstaben, keine Leerzeichen. Wird zur Rollen-ID.',
+	'role.name.required'         => 'Ein Rollenname ist erforderlich',
+	'role.name.reserved'         => 'Reservierter Name kann nicht verwendet werden',
+	'role.name.duplicate'        => 'Eine Rolle mit diesem Namen existiert bereits',
+	'role.notFound'              => 'Rolle nicht gefunden',
+	'role.permissions'           => 'Berechtigungen',
+	'role.permissions.saved'     => 'Berechtigungen gespeichert',
+	'role.protected'             => 'Diese Rolle kann nicht bearbeitet werden',
+	'role.admin.only'            => 'Nur Admins können Rollen verwalten',
+	'description'                => 'Beschreibung',
+	'permission.access'          => 'Zugriff',
+	'permission.files'           => 'Dateien',
+	'permission.languages'       => 'Sprachen',
+	'permission.pages'           => 'Seiten',
+	'permission.site'            => 'Website',
+	'permission.users'           => 'Benutzer',
+	'permission.user'            => 'Benutzer (eigener)',
+];

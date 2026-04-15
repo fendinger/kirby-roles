@@ -1,0 +1,32 @@
+{
+  "name": "fendinger/kirby-roles",
+  "description": "A Kirby CMS Panel plugin that adds a Roles menu item for managing user roles directly from the Panel",
+  "type": "kirby-plugin",
+  "license": "MIT",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Jens Fendinger",
+      "email": "jens@fendinger.de",
+      "homepage": "https://fendinger.de"
+    }
+  ],
+  "homepage": "https://github.com/fendinger/kirby-roles",
+  "keywords": [
+    "kirby",
+    "kirby-plugin",
+    "panel",
+    "roles",
+    "rights",
+    "permissions"
+  ],
+  "require": {
+    "getkirby/composer-installer": "^1.2",
+    "getkirby/cms": "^5.0"
+  },
+  "config": {
+    "allow-plugins": {
+      "getkirby/composer-installer": true
+    }
+  }
+}
