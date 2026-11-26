@@ -1,10 +1,13 @@
 <?php
 
+use Fendinger\Roles\Compat;
 use Kirby\Cms\App;
 use Kirby\Data\Data;
 use Kirby\Filesystem\Dir;
 use Kirby\Filesystem\F;
 use Kirby\Toolkit\I18n;
+
+require_once dirname(__DIR__, 2) . '/src/Compat.php';
 
 return [
 	'role.create' => [
@@ -177,7 +180,9 @@ return [
 			return [
 				'component' => 'k-remove-dialog',
 				'props'     => [
-					'text' => tt('role.delete.confirm', ['title' => $role->title()])
+					'text' => tt('role.delete.confirm', [
+						'title' => Compat::escape($role->title()),
+					])
 				]
 			];
 		},

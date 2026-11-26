@@ -2,7 +2,9 @@
 
 # Kirby Roles
 
-A Kirby 5 Panel plugin that adds a **Roles** menu item for managing user roles directly from the Panel. Create, edit, and delete roles with a visual permissions editor — no more manually editing YAML files.
+A Panel plugin for Kirby 5 and Kirby 6 that adds a **Roles** menu item for managing user roles directly from the Panel. Create, edit, and delete roles with a visual permissions editor — no more manually editing YAML files.
+
+Requires PHP 8.2 or newer. Kirby 6 itself requires PHP 8.3 or newer.
 
 ## Features
 

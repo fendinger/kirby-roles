@@ -1,9 +1,10 @@
 <?php
 
+use Fendinger\Roles\Compat;
 use Kirby\Cms\App;
-use Kirby\Panel\Ui\Buttons\ViewButton;
-use Kirby\Toolkit\Escape;
 use Kirby\Toolkit\I18n;
+
+require_once dirname(__DIR__, 2) . '/src/Compat.php';
 
 return [
 	'roles' => [
@@ -18,8 +19,8 @@ return [
 					'roles' => $roles->values(fn ($role) => [
 						'id'          => $role->id(),
 						'name'        => $role->name(),
-						'title'       => Escape::html($role->title()),
-						'description' => Escape::html($role->description() ?? ''),
+						'title'       => Compat::escape($role->title()),
+						'description' => Compat::escape($role->description() ?? ''),
 						'link'        => '/roles/' . $role->id(),
 					]),
 				]
@@ -52,7 +53,7 @@ return [
 			// settings button with dropdown options
 			$buttons = [];
 			if (!$isAdmin) {
-				$buttons[] = (new ViewButton(
+				$buttons[] = Compat::viewButton(
 					component: 'k-settings-view-button',
 					class: 'k-settings-view-button',
 					icon: 'cog',
@@ -70,7 +71,7 @@ return [
 							'dialog' => 'roles/' . $id . '/delete',
 						],
 					],
-				))->render();
+				);
 			}
 
 			return [
